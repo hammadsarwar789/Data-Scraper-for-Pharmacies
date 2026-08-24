@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.tmp
+
+# Data
+data/input/*.xlsx
+data/input/*.xls
+data/output/*.xlsx
+!data/input/Test_Registered_Premises.xlsx
+
+# Cache & Logs
+cache/*.json
+logs/*.log
+
+# Environment & IDE
+.env
+.venv/
+env/
+venv/
+.idea/
+.vscode/
+.DS_Store
